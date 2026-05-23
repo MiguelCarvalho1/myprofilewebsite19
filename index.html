@@ -923,12 +923,10 @@
                     </p>
                 </div>
                 <div class="about-stats reveal">
+                    <div class="stat-num">--</div>
+                    <div class="stat-label">Months at ARPMind</div>
                     <div class="stat-card">
-                        <div class="stat-num">11</div>
-                        <div class="stat-label">Months at ARPMind</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-num">28</div>
+                        <div class="stat-num">29</div>
                         <div class="stat-label">Years old</div>
                     </div>
                     <div class="stat-card">
@@ -1286,11 +1284,11 @@
                             class="contact-link"
                         >
                             <div class="contact-link-icon">✉️</div>
-                            miguelangelosilvacarvalho96@gmail.com
+                        
                         </a>
                         <a href="tel:+351926345881" class="contact-link">
                             <div class="contact-link-icon">📞</div>
-                            +351 926 345 881
+                            +351 926 *** ***
                         </a>
                         <a
                             href="https://www.linkedin.com/in/miguelsilvacarvalho"
@@ -1366,14 +1364,7 @@
         </section>
 
         <footer>
-            <p>
-                Built with ♥ by Miguel Carvalho · 2025 ·
-                <a
-                    href="https://github.com/MiguelCarvalho1/myprofilewebsite"
-                    style="color: var(--accent); text-decoration: none"
-                    >Source on GitHub</a
-                >
-            </p>
+            
         </footer>
 
         <script>
@@ -1410,6 +1401,16 @@
                     "opacity 0.6s ease, transform 0.6s ease";
                 tlObserver.observe(item);
             });
+                    function calcMonths(startDate) {
+          const start = new Date(startDate);
+          const now = new Date();
+          const months = (now.getFullYear() - start.getFullYear()) * 12 
+                       + (now.getMonth() - start.getMonth());
+          return months;
+        }
+
+document.querySelector('.stat-num').textContent = calcMonths('2025-07-17');
+            
         </script>
     </body>
 </html>
